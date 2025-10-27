@@ -10,8 +10,12 @@ const geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Earthquake Visualizer",
   description: "Real-time seismic activity monitoring and visualization",
-  viewport: "width=device-width, initial-scale=1",
-    generator: 'v0.app'
+  generator: 'v0.app'
+}
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
 }
 
 export default function RootLayout({

@@ -61,9 +61,8 @@ export default function EarthquakeList({ earthquakes, selectedEarthquake, onSele
               <tr
                 key={earthquake.id}
                 onClick={() => onSelectEarthquake(earthquake)}
-                className={`border-b border-border cursor-pointer transition-colors ${
-                  selectedEarthquake?.id === earthquake.id ? "bg-primary/10" : "hover:bg-secondary"
-                }`}
+                className={`border-b border-border cursor-pointer transition-colors ${selectedEarthquake?.id === earthquake.id ? "bg-primary/10" : "hover:bg-secondary"
+                  }`}
               >
                 <td className="px-4 py-3 text-foreground truncate">{earthquake.properties.place}</td>
                 <td className="px-4 py-3">
